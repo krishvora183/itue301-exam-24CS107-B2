@@ -16,7 +16,8 @@ createRoot(document.getElementById('root')).render(
     <NavBar />
     <main>
       <Routes>
-        <Route path="/" element={<LoginPage />} />
+        <Route path="/" element={<LoginPage key="customer" />} />
+        <Route path="/agent-login" element={<LoginPage key="agent" agentOnly />} />
         <Route path="/book" element={<ProtectedRoute role="customer"><BookParcelPage /></ProtectedRoute>} />
         <Route path="/my-parcels" element={<ProtectedRoute><MyParcelsPage /></ProtectedRoute>} />
         <Route path="/agent" element={<ProtectedRoute role="agent">
