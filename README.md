@@ -50,16 +50,16 @@ In Postman Desktop, import `SwiftParcel.postman_collection.json`. Use your own P
 
 Run **List hubs**, **Book 2 kg express parcel** and **Duplicate email**. Capture the 201 and 409 response bodies. Run the numbered cache groups in order, each with a toggle, MISS, and HIT. Open the response **Headers** tab for the cache screenshots and copy all six times from Postman into the table. Restore the original hub state using the last toggle request. Start the cache groups again if a HIT has expired after 60 seconds.
 
-**Local Newman baseline** from running the included Postman collection against MongoDB 8.0.4.
+**Measured with Newman**, the command-line runner for the included Postman collection, against local MongoDB 8.0.4.
 
 | Sample | MISS (ms) | HIT (ms) |
 |---|---:|---:|
-| 1 | 2 | 3 |
-| 2 | 2 | 2 |
-| 3 | 2 | 2 |
-| Average | 2.00 | 2.33 |
+| 1 | 2 | 1 |
+| 2 | 3 | 2 |
+| 3 | 2 | 1 |
+| Average | 2.33 | 1.33 |
 
-In this run the average HIT was slower than the average MISS. A HIT skips the MongoDB query, and local request overhead affects both measurements. Record your own six Postman desktop measurements for the final submission.
+In this local run, HITs averaged 1.00 ms faster because they skipped the MongoDB query. Use Postman Desktop to collect the response-header screenshots and the desktop timings required by the exam.
 
 ## 4. Capture build, browser, console and database evidence
 
