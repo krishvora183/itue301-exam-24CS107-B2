@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Customer login",
+    "code": 200,
+    "timeMs": 75
+  },
+  {
+    "name": "Agent login after database promotion",
+    "code": 200,
+    "timeMs": 72
+  },
+  {
+    "name": "List hubs and select one operational hub",
+    "code": 200,
+    "cache": "HIT",
+    "timeMs": 2
+  },
+  {
+    "name": "Book 2 kg express parcel",
+    "code": 201,
+    "timeMs": 7,
+    "body": {
+      "success": true,
+      "parcel": {
+        "trackingId": "SP-6b33cfe7-5f19-480b-99c2-2881885b2ecf",
+        "customerId": "6b17bcf28b78bc60f60f8981",
+        "originHubId": "6b17bcef0c9f76af76dc87e4",
+        "destinationCity": "Surat",
+        "weightKg": 2,
+        "serviceType": "express",
+        "charge": 135,
+        "status": "booked",
+        "_id": "6b17bcf28b78bc60f60f8983",
+        "createdAt": "2026-12-08T08:16:50.967Z",
+        "updatedAt": "2026-12-08T08:16:50.967Z",
+        "__v": 0
+      }
+    }
+  },
+  {
+    "name": "Reject overweight parcel",
+    "code": 400,
+    "timeMs": 1
+  },
+  {
+    "name": "Duplicate email",
+    "code": 409,
+    "timeMs": 75,
+    "body": {
+      "success": false,
+      "message": "Email already registered."
+    }
+  },
+  {
+    "name": "My parcels",
+    "code": 200,
+    "timeMs": 7
+  },
+  {
+    "name": "Reject skipped status",
+    "code": 400,
+    "timeMs": 3
+  },
+  {
+    "name": "Agent moves parcel to in-transit",
+    "code": 200,
+    "timeMs": 6
+  },
+  {
+    "name": "Reject cancellation after transit",
+    "code": 400,
+    "timeMs": 5
+  },
+  {
+    "name": "Book another parcel to test cancellation",
+    "code": 201,
+    "timeMs": 4
+  },
+  {
+    "name": "Cancel booked parcel",
+    "code": 200,
+    "timeMs": 3
+  },
+  {
+    "name": "Toggle hub before sample 1",
+    "code": 200,
+    "timeMs": 5
+  },
+  {
+    "name": "Cache MISS 1",
+    "code": 200,
+    "cache": "MISS",
+    "timeMs": 2
+  },
+  {
+    "name": "Cache HIT 1",
+    "code": 200,
+    "cache": "HIT",
+    "timeMs": 3
+  },
+  {
+    "name": "Toggle hub before sample 2",
+    "code": 200,
+    "timeMs": 3
+  },
+  {
+    "name": "Cache MISS 2",
+    "code": 200,
+    "cache": "MISS",
+    "timeMs": 2
+  },
+  {
+    "name": "Cache HIT 2",
+    "code": 200,
+    "cache": "HIT",
+    "timeMs": 2
+  },
+  {
+    "name": "Toggle hub before sample 3",
+    "code": 200,
+    "timeMs": 3
+  },
+  {
+    "name": "Cache MISS 3",
+    "code": 200,
+    "cache": "MISS",
+    "timeMs": 2
+  },
+  {
+    "name": "Cache HIT 3",
+    "code": 200,
+    "cache": "HIT",
+    "timeMs": 2
+  },
+  {
+    "name": "Restore original hub state",
+    "code": 200,
+    "timeMs": 7
+  },
+  {
+    "name": "Missing token",
+    "code": 401,
+    "timeMs": 12
+  },
+  {
+    "name": "Customer cannot toggle hub",
+    "code": 403,
+    "timeMs": 1
+  }
+]

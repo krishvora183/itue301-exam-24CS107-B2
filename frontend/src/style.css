@@ -1,0 +1,41 @@
+:root { font-family: system-ui, sans-serif; color: #17352e; background: #f4f6ef; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.top { background: #153a34; color: #f5f6eb; }
+nav, main { max-width: 1080px; margin: auto; padding: 1rem 1.5rem; }
+nav, .row, .nav-links { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+nav a { color: inherit; text-decoration: none; }
+nav a.active { text-decoration: underline; text-underline-offset: 0.35em; }
+.brand { font-size: 1.25rem; font-weight: 750; }
+.brand span { color: #dce895; }
+main { padding-block: clamp(2rem, 6vw, 5rem); }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -0.055em; line-height: 1.06; margin-bottom: 1rem; }
+h2 { font-size: 1.25rem; }
+p { line-height: 1.5; }
+a { color: #176351; }
+.card { background: #fff; border: 1px solid #dce5db; border-radius: 1rem; padding: clamp(1rem, 3vw, 1.65rem); box-shadow: 0 6px 20px #163a3408; }
+.narrow { max-width: 560px; margin: auto; }
+.login-layout, .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.intro { background: #dce895; padding: clamp(1.5rem, 5vw, 3rem); border-radius: 1rem; align-content: center; }
+form, label { display: grid; gap: 0.45rem; }
+form { gap: 1rem; }
+label { font-weight: 600; }
+input, select, button { font: inherit; border-radius: 0.5rem; padding: 0.65rem 0.8rem; }
+input, select { width: 100%; background: #fbfcf9; border: 1px solid #aebdb1; color: #17352e; }
+button { background: #176351; color: white; border: 1px solid transparent; cursor: pointer; font-weight: 650; }
+button:disabled { opacity: 0.55; cursor: wait; }
+.outline { color: inherit; background: transparent; border-color: currentColor; }
+.estimate { background: #eaf1cc; border-radius: 0.5rem; font-weight: 700; padding: 0.8rem; }
+.error { color: #982e23; }
+.page-heading { margin-bottom: 1.5rem; }
+.parcel { display: grid; gap: 0.75rem; }
+.parcel button { justify-self: start; }
+.tracking { font-family: ui-monospace, monospace; overflow-wrap: anywhere; font-size: 0.88rem; color: #4c645b; }
+.pill { display: inline-block; border-radius: 999px; padding: 0.25rem 0.6rem; font-weight: 700; font-size: 0.78rem; }
+.blue { background: #deecff; color: #1e4c88; }
+.orange { background: #ffedd8; color: #7c3f09; }
+.purple { background: #f0e4ff; color: #613281; }
+.green { background: #dcf2de; color: #1f632f; }
+.gray { background: #e9eaea; color: #4d5554; }
+@media (max-width: 680px) { .login-layout, .grid { grid-template-columns: 1fr; } }
